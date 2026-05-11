@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppUTN2026003.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Label Text="Bienvenido a la aplicación de mascotas"
+                   FontSize="24"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Id"></Label>
+            <Entry x:Name="txtId" Placeholder="Ingrese el Id de la mascota" />
+
+            <Label Text="Nombre"></Label>
+            <Entry x:Name="txtNombre" Placeholder="Ingrese el nombre de la mascota" />
+            
+            <Label Text="Raza"></Label>
+            <Entry x:Name="txtRaza" Placeholder="Ingrese la raza de la mascota" />
+            
+            <Label Text="Edad"></Label>
+            <Entry x:Name="txtEdad" Placeholder="Ingrese la edad de la mascota" />
+
+            <Button x:Name="cmdCrear" Text="Crear" Clicked="cmdCrear_Clicked"></Button>
+            <Button x:Name="cmdLerr" Text="Leer" Clicked="cmdLerr_Clicked"></Button>
+            <Button x:Name="cmdActualizar" Text="Actualizar" Clicked="cmdActualizar_Clicked"></Button>
+            <Button x:Name="cmdBorrar" Text="Borrar" Clicked="cmdBorrar_Clicked"></Button>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
